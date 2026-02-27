@@ -1,0 +1,41 @@
+
+
+.about {
+  width: 100%;
+  padding: 40px;
+
+}
+
+.about h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+
+.img img {
+  width: 35%;
+  height: auto;
+  border-radius: 12px;
+}
+
+
+.img p {
+  width: 50%;
+  text-align: justify;
+  font-size: 16px;
+  line-height: 1.7;
+}
+.img p strong {
+  display: block;
+  margin-top: 16px;
+  color: #c60c91;
+}
+
